@@ -1,0 +1,55 @@
+NEO_M8N_GPS	KEYWORD1
+
+# Core functions
+begin	KEYWORD2
+update	KEYWORD2
+autoLock	KEYWORD2
+
+# Status checking
+isConnected	KEYWORD2
+hasFix	KEYWORD2
+hasValidLocation	KEYWORD2
+hasValidTime	KEYWORD2
+hasValidDate	KEYWORD2
+
+# Data getters
+getLatitude	KEYWORD2
+getLongitude	KEYWORD2
+getAltitude	KEYWORD2
+getHour	KEYWORD2
+getMinute	KEYWORD2
+getSecond	KEYWORD2
+getDay	KEYWORD2
+getMonth	KEYWORD2
+getYear	KEYWORD2
+getSatellites	KEYWORD2
+getSatellitesInView	KEYWORD2
+getHDOP	KEYWORD2
+getSignalQuality	KEYWORD2
+getSignalBars	KEYWORD2
+getSpeedKmh	KEYWORD2
+getSpeedMph	KEYWORD2
+getSpeedKnots	KEYWORD2
+getCourse	KEYWORD2
+getDirection	KEYWORD2
+getTimeSinceFix	KEYWORD2
+
+# Utilities
+getMapsURL	KEYWORD2
+getDateTimeString	KEYWORD2
+getTimeString	KEYWORD2
+getDateString	KEYWORD2
+
+# Display functions
+printStatus	KEYWORD2
+printDetailedStatus	KEYWORD2
+printSatelliteProgress	KEYWORD2
+printRawData	KEYWORD2
+printAllData	KEYWORD2
+runDiagnostic	KEYWORD2
+
+# Diagnostic
+getCharsProcessed	KEYWORD2
+getFailedChecksums	KEYWORD2
+getTimeSearching	KEYWORD2
+getGPS	KEYWORD2
